@@ -18,6 +18,15 @@
     --foreground: #ededed;
   }
 }
+@media print {
+
+header,
+footer,
+[data-testid="comments-list"] {
+  display: none;
+}
+
+}
 
 body {
   background: var(--background);

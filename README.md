@@ -1,40 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# 🌍 Multilingual Recipe Web Application
 
-## Getting Started
+## 📌 Project Overview
+This project is a **Multilingual Recipe Web Application** built using **Next.js**.  
+The application allows users to explore different recipes and switch between multiple languages using internationalization (i18n).
 
-First, run the development server:
+The project demonstrates how to build a modern web application with **dynamic routing, static site generation, and multilingual support**.
+
+Users can view recipe details and easily switch between languages while staying on the same page.
+
+---
+
+## ✨ Features
+
+- 🌐 Multilingual support using Next.js i18n
+- 📖 Recipe listing page
+- 🔍 Dynamic recipe detail pages
+- ⚡ Static Site Generation (SSG)
+- 🔗 Language switcher
+- 📱 Responsive design
+- 🐳 Docker support for containerized deployment
+
+---
+
+## 🛠️ Technologies Used
+
+- Next.js
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Docker
+
+---
+
+## 📂 Project Structure
+
+```
+recipe-blog
+│
+├── pages
+│   ├── index.js
+│   ├── recipes
+│   │   ├── index.js
+│   │   └── [slug].js
+│
+├── components
+│   └── LanguageSwitcher.js
+│
+├── data
+│   └── recipes.js
+│
+├── next.config.js
+├── Dockerfile
+├── docker-compose.yml
+└── README.md
+```
+
+---
+
+## 🚀 Installation and Setup
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone <repository-url>
+cd recipe-blog
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the browser and visit:
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+---
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🐳 Running with Docker
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build and run the Docker container
 
-## Learn More
+```bash
+docker compose up --build
+```
 
-To learn more about Next.js, take a look at the following resources:
+After the container starts, open:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+```
+http://localhost:3000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🌍 Internationalization
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project supports multiple languages using **Next.js internationalization (i18n)**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+Supported languages:
+
+- English (en)
+- Spanish (es)
+- French (fr)
+
+Example routes:
+
+```
+/recipes/classic-paella
+/en/recipes/classic-paella
+/es/recipes/classic-paella
+/fr/recipes/classic-paella
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project the following concepts are implemented:
+
+- Next.js dynamic routing
+- Static Site Generation (SSG)
+- Internationalization (i18n)
+- Component-based architecture
+- Docker containerization
+
+---
+
+## 👩‍💻 Author
+
+**Bhagyasri Dwarampudi**
